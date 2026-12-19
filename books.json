@@ -1,1 +1,973 @@
-{"updated":"Not yet refreshed","books":[]}
+{
+  "updated": "2026-12-19",
+  "books": [
+    {
+      "id": "/works/OL45990319W",
+      "category": "Fiction",
+      "title": "Timber and Tide",
+      "author": "Carlo Nieves",
+      "year": 2027,
+      "cover": 15255454
+    },
+    {
+      "id": "/works/OL46695133W",
+      "category": "Fiction",
+      "title": "The Names We Refused",
+      "author": "H. Z. Nofal",
+      "year": 2027,
+      "cover": 15304225
+    },
+    {
+      "id": "/works/OL47036164W",
+      "category": "Fiction",
+      "title": "小説 機動戦士ガンダムSEED FREEDOM ZERO",
+      "author": "後藤リウ",
+      "year": 2027,
+      "cover": 15675614
+    },
+    {
+      "id": "/works/OL46069097W",
+      "category": "Fiction",
+      "title": "Clara & the Devil, Volume 2",
+      "author": "Olivie Blake",
+      "year": 2027,
+      "cover": 15262328
+    },
+    {
+      "id": "/works/OL44226525W",
+      "category": "Fiction",
+      "title": "Persona",
+      "author": "Aoife Josie Clements",
+      "year": 2026,
+      "cover": 15131130
+    },
+    {
+      "id": "/works/OL45151651W",
+      "category": "Fiction",
+      "title": "Unknown",
+      "author": "Riley Sager",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45151780W",
+      "category": "Fiction",
+      "title": "Man of My Dreams",
+      "author": "Olivia Worley",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45152057W",
+      "category": "Fiction",
+      "title": "Tales",
+      "author": "Dekker Green",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45156715W",
+      "category": "Fiction",
+      "title": "The Timeless Garden",
+      "author": "Carole Lehr Johnson",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45156941W",
+      "category": "Fiction",
+      "title": "Last Stop",
+      "author": "Gloria Oliver",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45157273W",
+      "category": "Fiction",
+      "title": "Daughter of Mine",
+      "author": "Angie Stanton",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45157403W",
+      "category": "Fiction",
+      "title": "Sucker Falls",
+      "author": "Drew Hayden Taylor",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45157490W",
+      "category": "Fiction",
+      "title": "Maíz y Masa",
+      "author": "C. J. Lazo",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45157493W",
+      "category": "Fiction",
+      "title": "Color of Silence",
+      "author": "C. J. Gryffin",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45157503W",
+      "category": "Fiction",
+      "title": "Dare to Dream Democracy",
+      "author": "Sharon McClure, Kavion Thomas",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45148107W",
+      "category": "Fiction",
+      "title": "Ambessa : Chosen of the Wolf : A League of Legends",
+      "author": "C. L. Clark",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45148110W",
+      "category": "Fiction",
+      "title": "Godzilla vs. America",
+      "author": "Tim Seeley, Caroline Cash",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45153070W",
+      "category": "Fiction",
+      "title": "Fluffy Paradise Volume 8",
+      "author": "Himawari, Kirouran",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45153170W",
+      "category": "Fiction",
+      "title": "Spectacular Things : Reese's Book Club",
+      "author": "Beck Dorey-Stein",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45153191W",
+      "category": "Fiction",
+      "title": "Beneath the Falling Camellia Blooms, Volume 2",
+      "author": "Natsuwo Ichikawa",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45153362W",
+      "category": "Fiction",
+      "title": "Darkest Rose : A Leena Rose",
+      "author": "Brandon M. Thamke",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45153365W",
+      "category": "Fiction",
+      "title": "Sherlock Holmes Dark Detective",
+      "author": "Christopher Sequeira",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45153474W",
+      "category": "Fiction",
+      "title": "Night of the Mallrats",
+      "author": "Nicolina Torres",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45153549W",
+      "category": "Fiction",
+      "title": "Wolverine by Saladin Ahmed Vol. 4",
+      "author": "Saladin Ahmed, Martin Coccolo",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45153862W",
+      "category": "Fiction",
+      "title": "Antonio Canales a Tommy Keane Novel",
+      "author": "Travis Myers, Natasha Myers Marsiguerra",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45153906W",
+      "category": "Fiction",
+      "title": "The Fires of December",
+      "author": "Brandon Sanderson",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45153983W",
+      "category": "Fiction",
+      "title": "Something to Be Saved",
+      "author": "Melanie Rigney, Barry Hansen",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45154033W",
+      "category": "Fiction",
+      "title": "Covenant Keepers",
+      "author": "Andrea Simpson",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45154179W",
+      "category": "Fiction",
+      "title": "Parasomnia",
+      "author": "Mike Watt, William Malone",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45154370W",
+      "category": "Fiction",
+      "title": "Yoga Bind",
+      "author": "Meryl Davids Landau",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45154374W",
+      "category": "Fiction",
+      "title": "Chrononauts Omnibus",
+      "author": "Mark Millar, Sean Gordon Murphy",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45154435W",
+      "category": "Fiction",
+      "title": "Nana & Me",
+      "author": "Modupe Temitope McGruder",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45154552W",
+      "category": "Fiction",
+      "title": "Bloodruth #3",
+      "author": "Jen Soska, Sylvia Soska",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45154553W",
+      "category": "Fiction",
+      "title": "Alphacore #3",
+      "author": "Chuck Dixon",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45154556W",
+      "category": "Fiction",
+      "title": "Mercy Heights",
+      "author": "Renee Dorland",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45154689W",
+      "category": "Fiction",
+      "title": "Space Junk",
+      "author": "Barry Munden",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45154784W",
+      "category": "Fiction",
+      "title": "Through the Quiet Storm",
+      "author": "Naomi Bennett",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45152196W",
+      "category": "Fiction",
+      "title": "I Want to Love You till Your Dying Day 8",
+      "author": "Nachi Aono",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45152351W",
+      "category": "Fiction",
+      "title": "Indulgent Charity",
+      "author": "Wayne Stinnett, Sharon Warddddddddddddddddddddddddddddd",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45152426W",
+      "category": "Fiction",
+      "title": "Salvia Kisses",
+      "author": "A. E. Kelly",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45152441W",
+      "category": "Fiction",
+      "title": "Iron Horse",
+      "author": "Robert Vaughan",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45152445W",
+      "category": "Fiction",
+      "title": "Mother Is Watching",
+      "author": "Karma Brown",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45152588W",
+      "category": "Fiction",
+      "title": "Last Time for Everything",
+      "author": "Evan S. Porter",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45152598W",
+      "category": "Fiction",
+      "title": "Ashes and Other Inheritances",
+      "author": "Cori Wamsley",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45152809W",
+      "category": "Fiction",
+      "title": "Haunting of Lavender House",
+      "author": "Natalie Kikic",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45152888W",
+      "category": "Fiction",
+      "title": "Stroke of Midnight",
+      "author": "Laurell K. Hamilton",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45152953W",
+      "category": "Fiction",
+      "title": "These Summer Storms",
+      "author": "Sarah MacLean",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45153027W",
+      "category": "Fiction",
+      "title": "Long Road to Blackwell",
+      "author": "Ken Fowler",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45155873W",
+      "category": "Fiction",
+      "title": "Brotherhood in War & Peace",
+      "author": "David Bentler, TalesTold Publishing LLC",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45155928W",
+      "category": "Fiction",
+      "title": "Clash of Heaven and Earth a Novel",
+      "author": "Emanuel Bennett",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45156095W",
+      "category": "Fiction",
+      "title": "Sentry",
+      "author": "Paul Jenkins, Christian Rosado",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45156301W",
+      "category": "Fiction",
+      "title": "The Everlasting Life of Charlie Wall",
+      "author": "Paul Wilborn",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45156633W",
+      "category": "Fiction",
+      "title": "Blue Strawberries Volume 2",
+      "author": "Chelsea Gilmore",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45147602W",
+      "category": "Fiction",
+      "title": "Coterie of Liars",
+      "author": "Kate Weston",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45154104W",
+      "category": "Fiction",
+      "title": "Barbara, the Dinosaur, and the Water Horse",
+      "author": "Madeleine Jones",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45154121W",
+      "category": "Fiction",
+      "title": "Correspondent : Deluxe Edition",
+      "author": "Virginia Evans",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45154322W",
+      "category": "Fiction",
+      "title": "See the Light, Kiss the Ground",
+      "author": "Steve Andrews",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45154945W",
+      "category": "Fiction",
+      "title": "Legendary Stratos League",
+      "author": "Jesse Conger",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45155151W",
+      "category": "Fiction",
+      "title": "Discretion and Folly",
+      "author": "Juliana Hoolihan Clayton",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL42455167W",
+      "category": "Movies",
+      "title": "Cinema of Quentin Tarantino",
+      "author": "Kieran Fisher, Andrew J. Rausch",
+      "year": 2025,
+      "cover": null
+    },
+    {
+      "id": "/works/OL44542818W",
+      "category": "Movies",
+      "title": "Collecting Cinema, Rewriting Film History",
+      "author": "André Habib, Louis Pelletier",
+      "year": 2025,
+      "cover": null
+    },
+    {
+      "id": "/works/OL44598456W",
+      "category": "Movies",
+      "title": "History and Appreciation of American Cinema",
+      "author": "Charles D. Myers",
+      "year": 2025,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45586671W",
+      "category": "Movies",
+      "title": "Exploring Art, Knowledge and Movement in Japanese Fashion",
+      "author": "VIVIEN JIAQIAN ZHU 朱嘉倩",
+      "year": 2025,
+      "cover": 15236852
+    },
+    {
+      "id": "/works/OL42459888W",
+      "category": "Movies",
+      "title": "Rear Window",
+      "author": "Jennifer O'Callaghan",
+      "year": 2025,
+      "cover": 15251428
+    },
+    {
+      "id": "/works/OL37579974W",
+      "category": "Movies",
+      "title": "Armchair Cinema",
+      "author": "Sheldon Hall",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL37588847W",
+      "category": "Movies",
+      "title": "Film Festivals, Ideology and Italian Art Cinema",
+      "author": "Rachel Johnson",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL42274591W",
+      "category": "Movies",
+      "title": "Madhavpur",
+      "author": "Chiman Maru",
+      "year": 2024,
+      "cover": 14830362
+    },
+    {
+      "id": "/works/OL46962419W",
+      "category": "Movies",
+      "title": "Surréalisme le rayon invisible",
+      "author": "Georges Sebbag",
+      "year": 2024,
+      "cover": 15596147
+    },
+    {
+      "id": "/works/OL42395323W",
+      "category": "Movies",
+      "title": "PUTIN'S LIST",
+      "author": "Hryhoriy Leshchenko",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45149653W",
+      "category": "Television",
+      "title": "Television Drama in Mexico",
+      "author": "Paul Julian Smith",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45155784W",
+      "category": "Television",
+      "title": "MAD AS HELL",
+      "author": "Harry Moses, Scott Pelley",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45543678W",
+      "category": "Television",
+      "title": "Fragments of Tactical Media",
+      "author": "Unknown author",
+      "year": 2026,
+      "cover": 15223847
+    },
+    {
+      "id": "/works/OL45840699W",
+      "category": "Television",
+      "title": "National Fraternity Day PH History",
+      "author": "Joleford Arrojo",
+      "year": 2026,
+      "cover": 15242420
+    },
+    {
+      "id": "/works/OL42396083W",
+      "category": "Television",
+      "title": "Migrants, Television and Australian Stories",
+      "author": "Kate Darian-Smith, Sue Turnbull",
+      "year": 2025,
+      "cover": null
+    },
+    {
+      "id": "/works/OL42405097W",
+      "category": "Television",
+      "title": "Screening Sherlock",
+      "author": "James Chapman",
+      "year": 2025,
+      "cover": null
+    },
+    {
+      "id": "/works/OL44552474W",
+      "category": "Television",
+      "title": "Local TV",
+      "author": "Annie Laurie Sullivan, Lauren Herold",
+      "year": 2025,
+      "cover": null
+    },
+    {
+      "id": "/works/OL42823332W",
+      "category": "Television",
+      "title": "A TOUR OF THE WORLD",
+      "author": "Malik Mansab Khan, Muhammad Rafique Abdul Aziz",
+      "year": 2025,
+      "cover": 14856377
+    },
+    {
+      "id": "/works/OL37891113W",
+      "category": "Television",
+      "title": "The Rainbow Age of Television",
+      "author": "Shayna Maci Warner",
+      "year": 2024,
+      "cover": 15123915
+    },
+    {
+      "id": "/works/OL37744314W",
+      "category": "Television",
+      "title": "Meta Television",
+      "author": "Erin Giannini",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL37570156W",
+      "category": "Television",
+      "title": "Playful Classics",
+      "author": "Juliette Harrisson, Martin Lindner",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL37581591W",
+      "category": "Television",
+      "title": "Latin America's Contested Pasts in Telenovelas and TV Series",
+      "author": "Mónika Contreras Saiz, Stefan Rinke",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL37582609W",
+      "category": "Television",
+      "title": "Television Studies and Series Research",
+      "author": "Denis Newiak, Dominik Maeder",
+      "year": 2024,
+      "cover": 14800627
+    },
+    {
+      "id": "/works/OL42394813W",
+      "category": "Television",
+      "title": "Ostalgie in German Cinema after Reunification",
+      "author": "Tatiana Astafeva",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL44584870W",
+      "category": "Television",
+      "title": "50 Years of Happy Days",
+      "author": "Insight Insight Editions",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL37625282W",
+      "category": "Television",
+      "title": "Motion Picture Paradise",
+      "author": "David Morton",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL38398002W",
+      "category": "Television",
+      "title": "50 Years of Happy Days",
+      "author": "Brian Levant, Fox, Fred, Jr.",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL37926632W",
+      "category": "Television",
+      "title": "Babylon Berlin, German Visual Spectacle, and Global Media Culture",
+      "author": "Hester Baer, Deborah Ascher Barnstone",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL37574945W",
+      "category": "Television",
+      "title": "Bootlegging the Airwaves",
+      "author": "Eleanor Patterson",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL46915997W",
+      "category": "Television",
+      "title": "It's all in the delivery",
+      "author": "Victoria Sturtevant",
+      "year": 2024,
+      "cover": 15524898
+    },
+    {
+      "id": "/works/OL45995552W",
+      "category": "History",
+      "title": "Recovering Lost Voices",
+      "author": "Michaela George, Elizabeth Drummey",
+      "year": 2026,
+      "cover": null
+    },
+    {
+      "id": "/works/OL42423664W",
+      "category": "History",
+      "title": "Radio Treason",
+      "author": "Rebecca West, Katie Roiphe",
+      "year": 2025,
+      "cover": null
+    },
+    {
+      "id": "/works/OL42542132W",
+      "category": "History",
+      "title": "Food in Nineteenth-Century British History : Volume IV",
+      "author": "Ian Miller",
+      "year": 2025,
+      "cover": null
+    },
+    {
+      "id": "/works/OL42482118W",
+      "category": "History",
+      "title": "Reading the World",
+      "author": "Edwin D. Rose",
+      "year": 2025,
+      "cover": 14840604
+    },
+    {
+      "id": "/works/OL44552662W",
+      "category": "History",
+      "title": "Seeking the High Ground",
+      "author": "Matthew Mason",
+      "year": 2025,
+      "cover": null
+    },
+    {
+      "id": "/works/OL44546116W",
+      "category": "History",
+      "title": "Misfire",
+      "author": "Brian P. Farrell",
+      "year": 2025,
+      "cover": null
+    },
+    {
+      "id": "/works/OL45018207W",
+      "category": "History",
+      "title": "A place of dreams",
+      "author": "Alison Twells, Open Book Publishers",
+      "year": 2025,
+      "cover": null
+    },
+    {
+      "id": "/works/OL44608728W",
+      "category": "History",
+      "title": "Bleiburg Massacre of the Croatian People",
+      "author": "Mike Palaich",
+      "year": 2025,
+      "cover": null
+    },
+    {
+      "id": "/works/OL27790262W",
+      "category": "History",
+      "title": "Great British Inventions",
+      "author": "Gilly Pickup",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL37873717W",
+      "category": "History",
+      "title": "Last Parish in the British Empire",
+      "author": "Peter McNiff",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL38014486W",
+      "category": "History",
+      "title": "Mitteleuropa Zwischen Ost und West. Kosmische und Menschliche Geschichte Band VI",
+      "author": "Rudolf Steiner",
+      "year": 2024,
+      "cover": 14827351
+    },
+    {
+      "id": "/works/OL38015032W",
+      "category": "History",
+      "title": "Battle of the Wastelands : The British and Dominion Corps' Engagements in the Northern Devastated Zone",
+      "author": "K. W. Mitchinson",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL37568085W",
+      "category": "History",
+      "title": "Sky Warriors",
+      "author": "Saul David",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL37614827W",
+      "category": "History",
+      "title": "Eventful Life of Philip Hankin",
+      "author": "Geoff Mynett",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL38388644W",
+      "category": "History",
+      "title": "British Military Expeditions and the Conquest of Africa, 1824-1920",
+      "author": "Lawrence Mbogoni",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL38368976W",
+      "category": "History",
+      "title": "Point of Failure",
+      "author": "Philip Mc Carty",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL37572935W",
+      "category": "History",
+      "title": "World of Late Antiquity",
+      "author": "Peter Robert Lamont Brown",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL39194333W",
+      "category": "History",
+      "title": "History of Jamaica",
+      "author": "Captivating History",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL39202110W",
+      "category": "History",
+      "title": "Reflecting on the British World",
+      "author": "Jatinder Mann, Bart Zielinski",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL41889026W",
+      "category": "History",
+      "title": "British History",
+      "author": "Captivating History",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL38614334W",
+      "category": "History",
+      "title": "Algerian Independence and the British Left",
+      "author": "Mélanie Torrent",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL38384957W",
+      "category": "History",
+      "title": "How the British Invented Communism (and Blamed It on the Jews)",
+      "author": "Richard Poe",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL38393299W",
+      "category": "History",
+      "title": "British and German Worlds in an Age of Divergence",
+      "author": "Niels Grüne, Stefan Ehrenpreis",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL38367737W",
+      "category": "History",
+      "title": "Best of All Appointments?",
+      "author": "Roger Wood",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL42576511W",
+      "category": "History",
+      "title": "The birds that wouldn't sing",
+      "author": "Justin T. Smith",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL37835161W",
+      "category": "History",
+      "title": "Bradley's Railway Guide",
+      "author": "Simon Bradley",
+      "year": 2024,
+      "cover": 15164391
+    },
+    {
+      "id": "/works/OL37584944W",
+      "category": "History",
+      "title": "A Short History of Transmisogyny",
+      "author": "Jules Gill-Peterson",
+      "year": 2024,
+      "cover": 15106313
+    },
+    {
+      "id": "/works/OL37886386W",
+      "category": "History",
+      "title": "British Empire",
+      "author": "Billy Wellman",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL37585398W",
+      "category": "History",
+      "title": "Agent Zo",
+      "author": "Clare Mulley",
+      "year": 2024,
+      "cover": 15556755
+    },
+    {
+      "id": "/works/OL38031765W",
+      "category": "History",
+      "title": "Sixties British Pop, Outside In",
+      "author": "Gordon Ross Thompson",
+      "year": 2024,
+      "cover": 15095069
+    },
+    {
+      "id": "/works/OL42399180W",
+      "category": "History",
+      "title": "Postwar Migration Policy and the Displaced of the British Zone in Germany, 1945-1951",
+      "author": "Imogen Bayley",
+      "year": 2024,
+      "cover": null
+    },
+    {
+      "id": "/works/OL47191280W",
+      "category": "History",
+      "title": "Empire World",
+      "author": "Sathnam Sanghera",
+      "year": 2024,
+      "cover": 15769907
+    }
+  ]
+}
